@@ -1,0 +1,11 @@
+ROWS=6
+COLS=12
+CURRENT_PLAYER=HUMAN
+EXIT_A=2,11,RIGHT
+EXIT_B=3,0,LEFT
+...CDD.K....
+...C..EK..I.
+.AAC..E.F.I.
+..H.....FBB.
+..H.JJ..F...
+..GGG...LL..

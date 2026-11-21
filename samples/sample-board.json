@@ -1,0 +1,31 @@
+{
+  "playerName" : "Player",
+  "rows" : 6,
+  "cols" : 12,
+  "currentPlayer" : "HUMAN",
+  "winner" : null,
+  "humanExit" : {
+    "row" : 2,
+    "col" : 11,
+    "direction" : "RIGHT"
+  },
+  "aiExit" : {
+    "row" : 3,
+    "col" : 0,
+    "direction" : "LEFT"
+  },
+  "vehicles" : [
+    { "id" : "A", "orientation" : "HORIZONTAL", "length" : 2, "row" : 2, "col" : 1, "role" : "HERO_HUMAN" },
+    { "id" : "B", "orientation" : "HORIZONTAL", "length" : 2, "row" : 3, "col" : 9, "role" : "HERO_AI" },
+    { "id" : "C", "orientation" : "VERTICAL", "length" : 3, "row" : 0, "col" : 3, "role" : "OBSTACLE" },
+    { "id" : "D", "orientation" : "HORIZONTAL", "length" : 2, "row" : 0, "col" : 4, "role" : "OBSTACLE" },
+    { "id" : "E", "orientation" : "VERTICAL", "length" : 2, "row" : 1, "col" : 6, "role" : "OBSTACLE" },
+    { "id" : "F", "orientation" : "VERTICAL", "length" : 3, "row" : 2, "col" : 8, "role" : "OBSTACLE" },
+    { "id" : "G", "orientation" : "HORIZONTAL", "length" : 3, "row" : 5, "col" : 2, "role" : "OBSTACLE" },
+    { "id" : "H", "orientation" : "VERTICAL", "length" : 2, "row" : 3, "col" : 2, "role" : "OBSTACLE" },
+    { "id" : "I", "orientation" : "VERTICAL", "length" : 2, "row" : 1, "col" : 10, "role" : "OBSTACLE" },
+    { "id" : "J", "orientation" : "HORIZONTAL", "length" : 2, "row" : 4, "col" : 4, "role" : "OBSTACLE" },
+    { "id" : "K", "orientation" : "VERTICAL", "length" : 2, "row" : 0, "col" : 7, "role" : "OBSTACLE" },
+    { "id" : "L", "orientation" : "HORIZONTAL", "length" : 2, "row" : 5, "col" : 8, "role" : "OBSTACLE" }
+  ]
+}
